@@ -43,24 +43,24 @@
     nav { display: flex; justify-content: space-between; align-items: center; height: 68px; }
     .logo { font-weight: 800; font-size: 1.1rem; color: #ffffff; text-decoration: none; letter-spacing: -0.02em; }
     .logo span { color: #e84393; }
-    .nav-links { display: flex; gap: 24px; align-items: center; list-style: none; }
-    .nav-links a { text-decoration: none; color: #cbd5e1; font-size: 0.9rem; font-weight: 600; transition: color 0.15s ease; }
+    .nav-links { display: flex; gap: 20px; align-items: center; list-style: none; }
+    .nav-links a { text-decoration: none; color: #cbd5e1; font-size: 0.88rem; font-weight: 600; transition: color 0.15s ease; }
     .nav-links a:hover { color: #ffffff; }
     .btn-nav {
       background-color: var(--eggplant);
       color: #ffffff !important;
       padding: 8px 16px;
       border-radius: 4px;
-      font-size: 0.86rem;
+      font-size: 0.84rem;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.04em;
     }
     .btn-nav:hover { background-color: var(--eggplant-hover); }
 
-    /* Hero - Dark & High Contrast */
+    /* Hero - Clean, Bold & No Metric Boxes */
     .hero {
-      padding: 80px 0 64px;
+      padding: 88px 0 76px;
       background: linear-gradient(135deg, #0b122b 0%, #15214d 65%, #3d002d 100%);
       color: #ffffff;
       border-bottom: 4px solid var(--royal);
@@ -96,14 +96,14 @@
       color: #e2e8f0;
       font-size: 1.02rem;
       max-width: 700px;
-      margin-bottom: 20px;
+      margin-bottom: 22px;
     }
     .interests-row {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       gap: 8px;
-      margin-bottom: 32px;
+      margin-bottom: 34px;
       max-width: 780px;
     }
     .interests-label {
@@ -148,23 +148,6 @@
     }
     .btn-secondary:hover { background-color: rgba(147, 197, 253, 0.15); border-color: #ffffff; }
 
-    /* Quick Metrics Strip */
-    .metrics-strip {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 16px;
-      margin-top: 52px;
-    }
-    .metric-card {
-      background: rgba(11, 18, 43, 0.72);
-      border: 1px solid rgba(147, 197, 253, 0.25);
-      border-left: 4px solid #e84393;
-      border-radius: 4px;
-      padding: 20px 22px;
-    }
-    .metric-value { font-size: 1.85rem; font-weight: 800; color: #ffffff; letter-spacing: -0.02em; }
-    .metric-label { font-size: 0.85rem; color: #cbd5e1; margin-top: 4px; }
-
     /* Sections */
     section { padding: 68px 0; }
     .section-alt {
@@ -186,6 +169,7 @@
 
     /* Cards Grid */
     .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
     .card {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -209,7 +193,7 @@
     .card ul { padding-left: 18px; font-size: 0.93rem; color: var(--text); }
     .card li { margin-bottom: 7px; }
 
-    /* Tags - Sharper & Bolder */
+    /* Tags */
     .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
     .tag {
       background: #e2e8f0;
@@ -226,8 +210,7 @@
     }
 
     .exp-stack { display: flex; flex-direction: column; gap: 16px; }
-    .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
-    .skill-group h4 { font-size: 0.98rem; font-weight: 800; color: var(--navy); margin-bottom: 10px; text-transform: uppercase; letter-spacing: 0.04em; }
+    .skill-group h4 { font-size: 0.96rem; font-weight: 800; color: var(--navy); margin-bottom: 10px; text-transform: uppercase; letter-spacing: 0.04em; }
 
     /* Footer */
     footer {
@@ -255,7 +238,7 @@
     .footer-links a:hover { background: var(--eggplant); border-color: var(--eggplant); }
     .copyright { font-size: 0.82rem; color: #94a3b8; }
 
-    @media (max-width: 680px) {
+    @media (max-width: 780px) {
       .nav-links { gap: 14px; }
       .hide-mobile { display: none; }
       .card-header { flex-direction: column; gap: 4px; }
@@ -269,9 +252,11 @@
       <nav>
         <a href="#" class="logo">Jazmin <span>Garza</span></a>
         <ul class="nav-links">
-          <li class="hide-mobile"><a href="#experience">Experience</a></li>
+          <li class="hide-mobile"><a href="#internships">Internships</a></li>
           <li class="hide-mobile"><a href="#projects">Projects</a></li>
-          <li class="hide-mobile"><a href="#skills">Skills</a></li>
+          <li class="hide-mobile"><a href="#published">Published Work</a></li>
+          <li class="hide-mobile"><a href="#involvement">Involvement</a></li>
+          <li class="hide-mobile"><a href="#certifications">Certifications</a></li>
           <li><a href="mailto:jazmingarza@college.harvard.edu" class="btn-nav">Contact</a></li>
         </ul>
       </nav>
@@ -279,6 +264,7 @@
   </header>
 
   <main>
+    <!-- Hero -->
     <div class="hero">
       <div class="container">
         <span class="badge">Harvard University • Class of 2029</span>
@@ -296,31 +282,17 @@
           <span class="tag">Financial Modeling</span>
         </div>
         <div class="hero-actions">
-          <a href="#projects" class="btn btn-primary">View Projects</a>
-          <a href="#experience" class="btn btn-secondary">Experience</a>
+          <a href="#internships" class="btn btn-primary">View Experience</a>
+          <a href="#projects" class="btn btn-secondary">Projects</a>
           <a href="mailto:jazmingarza@college.harvard.edu" class="btn btn-secondary">Email Me</a>
-        </div>
-
-        <div class="metrics-strip">
-          <div class="metric-card">
-            <div class="metric-value">$687M</div>
-            <div class="metric-label">Annual operations tracked in Power BI & D365 ERP</div>
-          </div>
-          <div class="metric-card">
-            <div class="metric-value">3.1M+</div>
-            <div class="metric-label">Journal entry lines migrated & automated</div>
-          </div>
-          <div class="metric-card">
-            <div class="metric-value">28.2K+</div>
-            <div class="metric-label">Page views led at Harvard Tech Review</div>
-          </div>
         </div>
       </div>
     </div>
 
-    <section id="experience">
+    <!-- Internships -->
+    <section id="internships">
       <div class="container">
-        <h2 class="section-title">Work Experience</h2>
+        <h2 class="section-title">Internships & Experience</h2>
         <p class="section-subtitle">Enterprise operations, ERP reporting, and data-driven engineering.</p>
 
         <div class="exp-stack">
@@ -372,9 +344,10 @@
       </div>
     </section>
 
+    <!-- Projects -->
     <section id="projects" class="section-alt">
       <div class="container">
-        <h2 class="section-title">Featured Projects</h2>
+        <h2 class="section-title">Projects</h2>
         <p class="section-subtitle">Quantitative modeling, environmental analytics, and financial underwriting.</p>
 
         <div class="grid-2">
@@ -431,12 +404,80 @@
       </div>
     </section>
 
-    <section id="skills">
+    <!-- Published Work -->
+    <section id="published">
       <div class="container">
-        <h2 class="section-title">Skills & Credentials</h2>
-        <p class="section-subtitle">Tools, certifications, and focus areas.</p>
+        <h2 class="section-title">Published Work</h2>
+        <p class="section-subtitle">Editorial writing, technology journalism, and research communication.</p>
 
-        <div class="skills-grid">
+        <div class="exp-stack">
+          <div class="card">
+            <div class="card-header">
+              <h3>Harvard Technology Review (HTR)</h3>
+              <span class="card-meta">Editorial & Digital Media</span>
+            </div>
+            <div class="card-org">Harvard University</div>
+            <p>Contributed to and led editorial and digital content strategy for Harvard Technology Review, generating <strong>28.2K+ page views</strong> across published technology and engineering coverage.</p>
+            <div class="tags">
+              <span class="tag tag-accent">28.2K+ Page Views</span>
+              <span class="tag">Science & Tech Writing</span>
+              <span class="tag">Editorial Leadership</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Campus Involvement -->
+    <section id="involvement" class="section-alt">
+      <div class="container">
+        <h2 class="section-title">Campus Involvement</h2>
+        <p class="section-subtitle">Leadership, student organizations, and community initiatives at Harvard.</p>
+
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-header">
+              <h3>Harvard Technology Review</h3>
+              <span class="card-meta">Active Member</span>
+            </div>
+            <div class="card-org">Harvard University</div>
+            <p>Collaborated with student writers and editors on emerging technology topics, helping drive 28.2K+ page views and expand readership.</p>
+            <div class="tags">
+              <span class="tag">Student Publication</span>
+              <span class="tag">Technology & Policy</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <h3>Additional Clubs & Leadership</h3>
+              <span class="card-meta">Coming Soon</span>
+            </div>
+            <div class="card-org">Harvard College</div>
+            <p>Add any other engineering societies, cultural organizations, or campus committees you'd like to highlight here.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications & Technical Skills -->
+    <section id="certifications">
+      <div class="container">
+        <h2 class="section-title">Certifications & Skills</h2>
+        <p class="section-subtitle">Industry credentials, technical stack, and languages.</p>
+
+        <div class="grid-3">
+          <div class="card skill-group">
+            <h4>Certifications</h4>
+            <div class="tags">
+              <span class="tag tag-accent">OSHA 30-Hour</span>
+              <span class="tag">Autodesk Certified User (Fusion & Revit)</span>
+              <span class="tag">IBM Data Fundamentals</span>
+              <span class="tag">Project Destined CRE Certified</span>
+              <span class="tag">JPMorganChase Early Insights</span>
+            </div>
+          </div>
+
           <div class="card skill-group">
             <h4>Analytics & ERP</h4>
             <div class="tags">
@@ -451,24 +492,10 @@
           </div>
 
           <div class="card skill-group">
-            <h4>Certifications & Programs</h4>
-            <div class="tags">
-              <span class="tag tag-accent">OSHA 30-Hour</span>
-              <span class="tag">Autodesk Certified User (Fusion & Revit)</span>
-              <span class="tag">IBM Data Fundamentals</span>
-              <span class="tag">Project Destined CRE Certified</span>
-              <span class="tag">JPMorganChase Early Insights</span>
-            </div>
-          </div>
-
-          <div class="card skill-group">
-            <h4>Languages & Focus Areas</h4>
+            <h4>Languages</h4>
             <div class="tags">
               <span class="tag tag-accent">English (Native)</span>
               <span class="tag tag-accent">Spanish (Fluent)</span>
-              <span class="tag">Supply Chain Traceability</span>
-              <span class="tag">Decarbonization Analytics</span>
-              <span class="tag">AI for Sustainability</span>
             </div>
           </div>
         </div>
