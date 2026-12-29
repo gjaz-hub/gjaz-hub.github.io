@@ -4,23 +4,23 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex, nofollow" />
-  <title>Jazmin Garza | Supply Chain Analytics & Engineering</title>
+  <title>Jazmin Garza | Engineering Sciences</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #420025;
-      --bg-deep: #2b0018;
-      --surface: #520630;
-      --surface-hover: #610a3a;
-      --magenta: #dc044f;
-      --magenta-hover: #f01862;
-      --coral: #f87e5f;
-      --peach: #fcd0b8;
-      --text: #fff5f0;
-      --muted: #e6c6cf;
-      --border: rgba(252, 208, 184, 0.16);
+      --bg: #effafd;
+      --surface: #ffffff;
+      --navy: #0e1738;
+      --royal: #4a8bdf;
+      --royal-soft: #e3f0fc;
+      --eggplant: #a0006d;
+      --eggplant-hover: #7d0055;
+      --eggplant-soft: #f9eaf4;
+      --text: #1b2440;
+      --muted: #4c5878;
+      --border: #d4e6f5;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -35,7 +35,7 @@
 
     /* Navigation */
     header {
-      background: rgba(43, 0, 24, 0.88);
+      background: rgba(255, 255, 255, 0.92);
       backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border);
       position: sticky;
@@ -43,33 +43,34 @@
       z-index: 100;
     }
     nav { display: flex; justify-content: space-between; align-items: center; height: 68px; }
-    .logo { font-weight: 800; font-size: 1.08rem; color: #ffffff; text-decoration: none; letter-spacing: -0.02em; }
-    .logo span { color: var(--coral); }
+    .logo { font-weight: 800; font-size: 1.08rem; color: var(--navy); text-decoration: none; letter-spacing: -0.02em; }
+    .logo span { color: var(--eggplant); }
     .nav-links { display: flex; gap: 24px; align-items: center; list-style: none; }
     .nav-links a { text-decoration: none; color: var(--muted); font-size: 0.92rem; font-weight: 500; transition: color 0.15s ease; }
-    .nav-links a:hover { color: #ffffff; }
+    .nav-links a:hover { color: var(--navy); }
     .btn-nav {
-      background-color: var(--magenta);
+      background-color: var(--navy);
       color: #ffffff !important;
       padding: 8px 16px;
       border-radius: 6px;
       font-size: 0.88rem;
       font-weight: 600;
     }
-    .btn-nav:hover { background-color: var(--magenta-hover); }
+    .btn-nav:hover { background-color: var(--eggplant); }
 
     /* Hero */
     .hero {
       padding: 76px 0 60px;
-      background: radial-gradient(circle at 85% 20%, rgba(220, 4, 79, 0.28) 0%, transparent 45%),
-                  linear-gradient(180deg, var(--bg-deep) 0%, var(--bg) 100%);
+      background: radial-gradient(circle at 88% 18%, rgba(74, 139, 223, 0.18) 0%, transparent 45%),
+                  radial-gradient(circle at 12% 85%, rgba(160, 0, 109, 0.08) 0%, transparent 40%),
+                  var(--bg);
       border-bottom: 1px solid var(--border);
     }
     .badge {
       display: inline-block;
-      background-color: rgba(248, 126, 95, 0.15);
-      color: var(--peach);
-      border: 1px solid rgba(248, 126, 95, 0.45);
+      background-color: var(--eggplant-soft);
+      color: var(--eggplant);
+      border: 1px solid rgba(160, 0, 109, 0.25);
       font-size: 0.82rem;
       font-weight: 600;
       padding: 5px 14px;
@@ -80,23 +81,37 @@
     .hero h1 {
       font-size: clamp(2.4rem, 5.5vw, 3.6rem);
       font-weight: 800;
-      color: #ffffff;
+      color: var(--navy);
       letter-spacing: -0.03em;
       line-height: 1.1;
       margin-bottom: 14px;
     }
     .hero-subtitle {
-      font-size: 1.18rem;
+      font-size: 1.15rem;
       font-weight: 600;
-      color: var(--coral);
+      color: var(--royal);
       margin-bottom: 16px;
-      max-width: 720px;
+      max-width: 780px;
     }
     .hero-desc {
       color: var(--muted);
       font-size: 1.02rem;
-      max-width: 680px;
+      max-width: 700px;
+      margin-bottom: 18px;
+    }
+    .interests-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
       margin-bottom: 30px;
+      max-width: 760px;
+    }
+    .interests-label {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-right: 4px;
     }
     .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
     .btn {
@@ -109,17 +124,17 @@
       transition: all 0.15s ease;
     }
     .btn-primary {
-      background-color: var(--magenta);
+      background-color: var(--eggplant);
       color: #ffffff;
-      box-shadow: 0 4px 16px rgba(220, 4, 79, 0.35);
+      box-shadow: 0 4px 14px rgba(160, 0, 109, 0.25);
     }
-    .btn-primary:hover { background-color: var(--magenta-hover); transform: translateY(-1px); }
+    .btn-primary:hover { background-color: var(--eggplant-hover); transform: translateY(-1px); }
     .btn-secondary {
-      background-color: rgba(255, 255, 255, 0.06);
-      color: var(--peach);
-      border: 1px solid rgba(252, 208, 184, 0.35);
+      background-color: var(--surface);
+      color: var(--navy);
+      border: 1px solid var(--border);
     }
-    .btn-secondary:hover { background-color: rgba(255, 255, 255, 0.12); border-color: var(--peach); }
+    .btn-secondary:hover { border-color: var(--royal); color: var(--royal); }
 
     /* Quick Metrics Strip */
     .metrics-strip {
@@ -131,21 +146,22 @@
     .metric-card {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-top: 3px solid var(--coral);
+      border-top: 3px solid var(--royal);
       border-radius: 10px;
       padding: 20px 22px;
+      box-shadow: 0 2px 10px rgba(14, 23, 56, 0.04);
     }
-    .metric-value { font-size: 1.6rem; font-weight: 800; color: #ffffff; letter-spacing: -0.02em; }
+    .metric-value { font-size: 1.6rem; font-weight: 800; color: var(--navy); letter-spacing: -0.02em; }
     .metric-label { font-size: 0.86rem; color: var(--muted); margin-top: 4px; }
 
     /* Sections */
     section { padding: 68px 0; }
     .section-alt {
-      background: var(--bg-deep);
+      background: var(--surface);
       border-top: 1px solid var(--border);
       border-bottom: 1px solid var(--border);
     }
-    .section-title { font-size: 1.75rem; font-weight: 800; color: #ffffff; letter-spacing: -0.02em; margin-bottom: 8px; }
+    .section-title { font-size: 1.75rem; font-weight: 800; color: var(--navy); letter-spacing: -0.02em; margin-bottom: 8px; }
     .section-subtitle { color: var(--muted); font-size: 0.96rem; margin-bottom: 30px; }
 
     /* Cards Grid */
@@ -155,17 +171,18 @@
       border: 1px solid var(--border);
       border-radius: 12px;
       padding: 26px;
-      transition: transform 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
     }
+    .section-alt .card { background: var(--bg); }
     .card:hover {
-      transform: translateY(-3px);
-      background: var(--surface-hover);
-      border-color: rgba(248, 126, 95, 0.5);
+      transform: translateY(-2px);
+      border-color: var(--royal);
+      box-shadow: 0 8px 24px rgba(14, 23, 56, 0.06);
     }
     .card-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 10px; }
-    .card h3 { font-size: 1.15rem; font-weight: 700; color: #ffffff; line-height: 1.3; }
-    .card-meta { font-size: 0.84rem; font-weight: 600; color: var(--coral); white-space: nowrap; }
-    .card-org { font-size: 0.9rem; font-weight: 500; color: var(--peach); margin-bottom: 12px; }
+    .card h3 { font-size: 1.15rem; font-weight: 700; color: var(--navy); line-height: 1.3; }
+    .card-meta { font-size: 0.84rem; font-weight: 600; color: var(--eggplant); white-space: nowrap; }
+    .card-org { font-size: 0.9rem; font-weight: 600; color: var(--royal); margin-bottom: 12px; }
     .card p { font-size: 0.94rem; color: var(--text); margin-bottom: 14px; }
     .card ul { padding-left: 18px; font-size: 0.93rem; color: var(--text); }
     .card li { margin-bottom: 7px; }
@@ -173,47 +190,45 @@
     /* Tags */
     .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
     .tag {
-      background: rgba(255, 255, 255, 0.08);
-      color: var(--peach);
+      background: var(--royal-soft);
+      color: var(--navy);
       font-size: 0.78rem;
       font-weight: 600;
       padding: 4px 10px;
       border-radius: 6px;
-      border: 1px solid rgba(252, 208, 184, 0.2);
     }
     .tag-accent {
-      background: rgba(220, 4, 79, 0.22);
-      color: #ffd6e4;
-      border: 1px solid rgba(220, 4, 79, 0.55);
+      background: var(--eggplant-soft);
+      color: var(--eggplant);
+      border: 1px solid rgba(160, 0, 109, 0.25);
     }
 
     .exp-stack { display: flex; flex-direction: column; gap: 16px; }
     .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
-    .skill-group h4 { font-size: 0.98rem; font-weight: 700; color: var(--coral); margin-bottom: 10px; }
+    .skill-group h4 { font-size: 0.98rem; font-weight: 700; color: var(--navy); margin-bottom: 10px; }
 
     /* Footer */
     footer {
-      background: #1f0011;
-      color: var(--text);
+      background: var(--navy);
+      color: #ffffff;
       padding: 52px 0;
       text-align: center;
-      border-top: 1px solid var(--border);
     }
     footer h2 { color: #ffffff; font-size: 1.6rem; font-weight: 800; margin-bottom: 10px; }
-    footer p { color: var(--muted); font-size: 0.95rem; margin-bottom: 24px; }
+    footer p { color: #c7d6ed; font-size: 0.95rem; margin-bottom: 24px; }
     .footer-links { display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; margin-bottom: 28px; }
     .footer-links a {
-      color: var(--peach);
+      color: #ffffff;
       text-decoration: none;
-      border: 1px solid rgba(252, 208, 184, 0.35);
+      border: 1px solid rgba(255, 255, 255, 0.28);
       padding: 10px 20px;
       border-radius: 6px;
       font-size: 0.9rem;
       font-weight: 600;
       transition: all 0.15s ease;
     }
-    .footer-links a:hover { background: var(--magenta); border-color: var(--magenta); color: #ffffff; }
-    .copyright { font-size: 0.82rem; color: rgba(230, 198, 207, 0.7); }
+    .footer-links a:hover { background: var(--eggplant); border-color: var(--eggplant); }
+    .copyright { font-size: 0.82rem; color: #94a9cc; }
 
     @media (max-width: 680px) {
       .nav-links { gap: 14px; }
@@ -243,10 +258,18 @@
       <div class="container">
         <span class="badge">Harvard University • Class of 2029</span>
         <h1>Jazmin Garza</h1>
-        <p class="hero-subtitle">Environmental Science & Engineering | Supply Chain Analytics, ERP Automation & Decarbonization</p>
+        <p class="hero-subtitle">Engineering Sciences, Bachelor of Science (Environmental Science & Engineering Track) • ABET-Accredited Program</p>
         <p class="hero-desc">
-          Using Python, Power BI, SQL, and enterprise ERP systems to turn complex operational data into resilient, cost-efficient, and sustainable supply chains. Bilingual (English/Spanish) with hands-on utility operations and financial modeling experience.
+          I'm an engineering student interested in using data, technology, and quantitative modeling to solve real-world operational and environmental challenges. Bilingual (English/Spanish) with experience spanning utility operations, enterprise systems, and research.
         </p>
+        <div class="interests-row">
+          <span class="interests-label">Interests:</span>
+          <span class="tag tag-accent">Supply Chain & Operations</span>
+          <span class="tag">Data Analytics & Automation</span>
+          <span class="tag">Sustainability & Decarbonization</span>
+          <span class="tag">Energy Systems</span>
+          <span class="tag">Financial Modeling</span>
+        </div>
         <div class="hero-actions">
           <a href="#projects" class="btn btn-primary">View Projects</a>
           <a href="#experience" class="btn btn-secondary">Experience</a>
@@ -431,7 +454,7 @@
   <footer>
     <div class="container">
       <h2>Let's Connect</h2>
-      <p>Alamo, TX • Cambridge, MA • Open to Summer Supply Chain & Engineering Internships</p>
+      <p>Alamo, TX • Cambridge, MA</p>
       <div class="footer-links">
         <a href="mailto:jazmingarza@college.harvard.edu">jazmingarza@college.harvard.edu</a>
         <a href="https://github.com/gjaz-hub" target="_blank">GitHub</a>
