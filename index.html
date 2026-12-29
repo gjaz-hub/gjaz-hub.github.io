@@ -58,12 +58,31 @@
     }
     .btn-nav:hover { background-color: var(--eggplant-hover); }
 
-    /* Hero - Clean, Bold & No Metric Boxes */
+    /* Hero */
     .hero {
-      padding: 88px 0 76px;
+      padding: 84px 0 76px;
       background: linear-gradient(135deg, #0b122b 0%, #15214d 65%, #3d002d 100%);
       color: #ffffff;
       border-bottom: 4px solid var(--royal);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 290px;
+      gap: 48px;
+      align-items: center;
+    }
+    .hero-photo-wrap {
+      justify-self: end;
+    }
+    .hero-photo {
+      width: 290px;
+      height: 340px;
+      object-fit: cover;
+      object-position: center top;
+      border-radius: 6px;
+      border: 3px solid var(--royal);
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.35);
+      display: block;
     }
     .badge {
       display: inline-block;
@@ -242,6 +261,12 @@
       .nav-links { gap: 14px; }
       .hide-mobile { display: none; }
       .card-header { flex-direction: column; gap: 4px; }
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+      .hero-photo-wrap { justify-self: start; }
+      .hero-photo { width: 220px; height: 260px; }
     }
   </style>
 </head>
@@ -266,25 +291,30 @@
   <main>
     <!-- Hero -->
     <div class="hero">
-      <div class="container">
-        <span class="badge">Harvard University • Class of 2029</span>
-        <h1>Jazmin Garza</h1>
-        <p class="hero-subtitle">Engineering Sciences, Bachelor of Science (Environmental Science & Engineering Track) • ABET-Accredited Program</p>
-        <p class="hero-desc">
-          I'm an engineering student interested in using data, technology, and quantitative modeling to solve real-world operational and environmental challenges. Bilingual (English/Spanish) with experience spanning utility operations, enterprise systems, and research.
-        </p>
-        <div class="interests-row">
-          <span class="interests-label">Interests:</span>
-          <span class="tag tag-accent">Supply Chain & Operations</span>
-          <span class="tag">Data Analytics & Automation</span>
-          <span class="tag">Sustainability & Decarbonization</span>
-          <span class="tag">Energy Systems</span>
-          <span class="tag">Financial Modeling</span>
+      <div class="container hero-grid">
+        <div>
+          <span class="badge">Harvard University • Class of 2029</span>
+          <h1>Jazmin Garza</h1>
+          <p class="hero-subtitle">Engineering Sciences, Bachelor of Science (Environmental Science & Engineering Track) • ABET-Accredited Program</p>
+          <p class="hero-desc">
+            I'm an engineering student interested in using data, technology, and quantitative modeling to solve real-world operational and environmental challenges. Bilingual (English/Spanish) with experience spanning utility operations, enterprise systems, and research.
+          </p>
+          <div class="interests-row">
+            <span class="interests-label">Interests:</span>
+            <span class="tag tag-accent">Supply Chain & Operations</span>
+            <span class="tag">Data Analytics & Automation</span>
+            <span class="tag">Sustainability & Decarbonization</span>
+            <span class="tag">Energy Systems</span>
+            <span class="tag">Financial Modeling</span>
+          </div>
+          <div class="hero-actions">
+            <a href="#internships" class="btn btn-primary">View Experience</a>
+            <a href="#projects" class="btn btn-secondary">Projects</a>
+            <a href="mailto:jazmingarza@college.harvard.edu" class="btn btn-secondary">Email Me</a>
+          </div>
         </div>
-        <div class="hero-actions">
-          <a href="#internships" class="btn btn-primary">View Experience</a>
-          <a href="#projects" class="btn btn-secondary">Projects</a>
-          <a href="mailto:jazmingarza@college.harvard.edu" class="btn btn-secondary">Email Me</a>
+        <div class="hero-photo-wrap">
+          <img src="headshot.JPG" alt="Jazmin Garza" class="hero-photo" />
         </div>
       </div>
     </div>
