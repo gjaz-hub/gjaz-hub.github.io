@@ -7,19 +7,20 @@
   <title>Jazmin Garza | Supply Chain Analytics & Engineering</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #f8fafc;
-      --surface: #ffffff;
-      --navy: #0f2942;
-      --navy-light: #1e3a5f;
-      --green: #166534;
-      --green-soft: #ecfdf5;
-      --green-border: #bbf7d0;
-      --text: #1e293b;
-      --muted: #475569;
-      --border: #e2e8f0;
+      --bg: #420025;
+      --bg-deep: #2b0018;
+      --surface: #520630;
+      --surface-hover: #610a3a;
+      --magenta: #dc044f;
+      --magenta-hover: #f01862;
+      --coral: #f87e5f;
+      --peach: #fcd0b8;
+      --text: #fff5f0;
+      --muted: #e6c6cf;
+      --border: rgba(252, 208, 184, 0.16);
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -34,55 +35,118 @@
 
     /* Navigation */
     header {
-      background: rgba(255, 255, 255, 0.92);
-      backdrop-filter: blur(8px);
+      background: rgba(43, 0, 24, 0.88);
+      backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border);
       position: sticky;
       top: 0;
       z-index: 100;
     }
     nav { display: flex; justify-content: space-between; align-items: center; height: 68px; }
-    .logo { font-weight: 700; font-size: 1.05rem; color: var(--navy); text-decoration: none; letter-spacing: -0.02em; }
-    .logo span { color: var(--green); }
+    .logo { font-weight: 800; font-size: 1.08rem; color: #ffffff; text-decoration: none; letter-spacing: -0.02em; }
+    .logo span { color: var(--coral); }
     .nav-links { display: flex; gap: 24px; align-items: center; list-style: none; }
     .nav-links a { text-decoration: none; color: var(--muted); font-size: 0.92rem; font-weight: 500; transition: color 0.15s ease; }
-    .nav-links a:hover { color: var(--navy); }
-    .btn-nav { background-color: var(--navy); color: #ffffff !important; padding: 8px 16px; border-radius: 6px; font-size: 0.88rem; }
-    .btn-nav:hover { background-color: var(--navy-light); }
+    .nav-links a:hover { color: #ffffff; }
+    .btn-nav {
+      background-color: var(--magenta);
+      color: #ffffff !important;
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+    .btn-nav:hover { background-color: var(--magenta-hover); }
 
     /* Hero */
-    .hero { padding: 72px 0 56px; background: linear-gradient(180deg, #ffffff 0%, #f1f5f9 100%); border-bottom: 1px solid var(--border); }
+    .hero {
+      padding: 76px 0 60px;
+      background: radial-gradient(circle at 85% 20%, rgba(220, 4, 79, 0.28) 0%, transparent 45%),
+                  linear-gradient(180deg, var(--bg-deep) 0%, var(--bg) 100%);
+      border-bottom: 1px solid var(--border);
+    }
     .badge {
       display: inline-block;
-      background-color: var(--green-soft);
-      color: var(--green);
-      border: 1px solid var(--green-border);
+      background-color: rgba(248, 126, 95, 0.15);
+      color: var(--peach);
+      border: 1px solid rgba(248, 126, 95, 0.45);
       font-size: 0.82rem;
       font-weight: 600;
-      padding: 4px 12px;
+      padding: 5px 14px;
       border-radius: 999px;
       margin-bottom: 18px;
+      letter-spacing: 0.01em;
     }
-    .hero h1 { font-size: clamp(2.2rem, 5vw, 3.2rem); color: var(--navy); letter-spacing: -0.03em; line-height: 1.15; margin-bottom: 14px; }
-    .hero-subtitle { font-size: 1.15rem; font-weight: 500; color: var(--navy-light); margin-bottom: 16px; max-width: 720px; }
-    .hero-desc { color: var(--muted); font-size: 1rem; max-width: 680px; margin-bottom: 28px; }
+    .hero h1 {
+      font-size: clamp(2.4rem, 5.5vw, 3.6rem);
+      font-weight: 800;
+      color: #ffffff;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+      margin-bottom: 14px;
+    }
+    .hero-subtitle {
+      font-size: 1.18rem;
+      font-weight: 600;
+      color: var(--coral);
+      margin-bottom: 16px;
+      max-width: 720px;
+    }
+    .hero-desc {
+      color: var(--muted);
+      font-size: 1.02rem;
+      max-width: 680px;
+      margin-bottom: 30px;
+    }
     .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
-    .btn { display: inline-block; text-decoration: none; font-weight: 600; font-size: 0.92rem; padding: 11px 20px; border-radius: 8px; transition: all 0.15s ease; }
-    .btn-primary { background-color: var(--green); color: #ffffff; }
-    .btn-primary:hover { background-color: #14532d; }
-    .btn-secondary { background-color: #ffffff; color: var(--navy); border: 1px solid #cbd5e1; }
-    .btn-secondary:hover { border-color: var(--navy); }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.92rem;
+      padding: 12px 22px;
+      border-radius: 8px;
+      transition: all 0.15s ease;
+    }
+    .btn-primary {
+      background-color: var(--magenta);
+      color: #ffffff;
+      box-shadow: 0 4px 16px rgba(220, 4, 79, 0.35);
+    }
+    .btn-primary:hover { background-color: var(--magenta-hover); transform: translateY(-1px); }
+    .btn-secondary {
+      background-color: rgba(255, 255, 255, 0.06);
+      color: var(--peach);
+      border: 1px solid rgba(252, 208, 184, 0.35);
+    }
+    .btn-secondary:hover { background-color: rgba(255, 255, 255, 0.12); border-color: var(--peach); }
 
     /* Quick Metrics Strip */
-    .metrics-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-top: 44px; }
-    .metric-card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 18px 20px; }
-    .metric-value { font-size: 1.45rem; font-weight: 700; color: var(--navy); letter-spacing: -0.02em; }
-    .metric-label { font-size: 0.85rem; color: var(--muted); margin-top: 2px; }
+    .metrics-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+      margin-top: 48px;
+    }
+    .metric-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--coral);
+      border-radius: 10px;
+      padding: 20px 22px;
+    }
+    .metric-value { font-size: 1.6rem; font-weight: 800; color: #ffffff; letter-spacing: -0.02em; }
+    .metric-label { font-size: 0.86rem; color: var(--muted); margin-top: 4px; }
 
     /* Sections */
-    section { padding: 64px 0; }
-    .section-title { font-size: 1.65rem; color: var(--navy); letter-spacing: -0.02em; margin-bottom: 8px; }
-    .section-subtitle { color: var(--muted); font-size: 0.96rem; margin-bottom: 28px; }
+    section { padding: 68px 0; }
+    .section-alt {
+      background: var(--bg-deep);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .section-title { font-size: 1.75rem; font-weight: 800; color: #ffffff; letter-spacing: -0.02em; margin-bottom: 8px; }
+    .section-subtitle { color: var(--muted); font-size: 0.96rem; margin-bottom: 30px; }
 
     /* Cards Grid */
     .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
@@ -90,35 +154,66 @@
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 24px;
-      transition: transform 0.15s ease, box-shadow 0.15s ease;
+      padding: 26px;
+      transition: transform 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
     }
-    .card:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(15, 41, 66, 0.06); }
+    .card:hover {
+      transform: translateY(-3px);
+      background: var(--surface-hover);
+      border-color: rgba(248, 126, 95, 0.5);
+    }
     .card-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 10px; }
-    .card h3 { font-size: 1.12rem; color: var(--navy); line-height: 1.3; }
-    .card-meta { font-size: 0.84rem; font-weight: 600; color: var(--green); white-space: nowrap; }
-    .card-org { font-size: 0.9rem; font-weight: 500; color: var(--muted); margin-bottom: 12px; }
+    .card h3 { font-size: 1.15rem; font-weight: 700; color: #ffffff; line-height: 1.3; }
+    .card-meta { font-size: 0.84rem; font-weight: 600; color: var(--coral); white-space: nowrap; }
+    .card-org { font-size: 0.9rem; font-weight: 500; color: var(--peach); margin-bottom: 12px; }
     .card p { font-size: 0.94rem; color: var(--text); margin-bottom: 14px; }
     .card ul { padding-left: 18px; font-size: 0.93rem; color: var(--text); }
-    .card li { margin-bottom: 6px; }
+    .card li { margin-bottom: 7px; }
 
     /* Tags */
-    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
-    .tag { background: #f1f5f9; color: var(--navy-light); font-size: 0.78rem; font-weight: 600; padding: 4px 10px; border-radius: 6px; }
-    .tag-green { background: var(--green-soft); color: var(--green); border: 1px solid var(--green-border); }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+    .tag {
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--peach);
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 6px;
+      border: 1px solid rgba(252, 208, 184, 0.2);
+    }
+    .tag-accent {
+      background: rgba(220, 4, 79, 0.22);
+      color: #ffd6e4;
+      border: 1px solid rgba(220, 4, 79, 0.55);
+    }
 
     .exp-stack { display: flex; flex-direction: column; gap: 16px; }
     .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
-    .skill-group h4 { font-size: 0.95rem; color: var(--navy); margin-bottom: 10px; }
+    .skill-group h4 { font-size: 0.98rem; font-weight: 700; color: var(--coral); margin-bottom: 10px; }
 
     /* Footer */
-    footer { background: var(--navy); color: #e2e8f0; padding: 48px 0; text-align: center; }
-    footer h2 { color: #ffffff; font-size: 1.5rem; margin-bottom: 10px; }
-    footer p { color: #cbd5e1; font-size: 0.95rem; margin-bottom: 22px; }
+    footer {
+      background: #1f0011;
+      color: var(--text);
+      padding: 52px 0;
+      text-align: center;
+      border-top: 1px solid var(--border);
+    }
+    footer h2 { color: #ffffff; font-size: 1.6rem; font-weight: 800; margin-bottom: 10px; }
+    footer p { color: var(--muted); font-size: 0.95rem; margin-bottom: 24px; }
     .footer-links { display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; margin-bottom: 28px; }
-    .footer-links a { color: #ffffff; text-decoration: none; border: 1px solid rgba(255, 255, 255, 0.25); padding: 9px 18px; border-radius: 6px; font-size: 0.9rem; font-weight: 500; }
-    .footer-links a:hover { background: rgba(255, 255, 255, 0.1); }
-    .copyright { font-size: 0.82rem; color: #94a3b8; }
+    .footer-links a {
+      color: var(--peach);
+      text-decoration: none;
+      border: 1px solid rgba(252, 208, 184, 0.35);
+      padding: 10px 20px;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: all 0.15s ease;
+    }
+    .footer-links a:hover { background: var(--magenta); border-color: var(--magenta); color: #ffffff; }
+    .copyright { font-size: 0.82rem; color: rgba(230, 198, 207, 0.7); }
 
     @media (max-width: 680px) {
       .nav-links { gap: 14px; }
@@ -192,8 +287,8 @@
               <li>Automated enterprise reporting by migrating 3.1M+ journal entry lines and 15+ years of legacy project tracking from Excel into Power BI dashboards linked to D365 ERP; built custom DAX frameworks tracking $687M in annual operations.</li>
             </ul>
             <div class="tags">
-              <span class="tag tag-green">D365 ERP</span>
-              <span class="tag tag-green">Power BI & DAX</span>
+              <span class="tag tag-accent">D365 ERP</span>
+              <span class="tag tag-accent">Power BI & DAX</span>
               <span class="tag">Copilot Studio</span>
               <span class="tag">Operations Automation</span>
             </div>
@@ -229,7 +324,7 @@
       </div>
     </section>
 
-    <section id="projects" style="background: #ffffff; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+    <section id="projects" class="section-alt">
       <div class="container">
         <h2 class="section-title">Featured Projects</h2>
         <p class="section-subtitle">Quantitative modeling, environmental analytics, and financial underwriting.</p>
@@ -242,7 +337,7 @@
             </div>
             <p>Deployed optical particle sensors around Harvard's Eliot House construction perimeter to measure PM<sub>1</sub>, PM<sub>2.5</sub>, and PM<sub>10</sub>. Processed 10-second UTC logs into hourly averages and ran paired t-tests in Python, identifying a statistically significant +4.42 μg/m³ morning elevation (<em>p</em> = 0.0188) to inform dust-mitigation guidelines.</p>
             <div class="tags">
-              <span class="tag tag-green">Python (SciPy, pandas)</span>
+              <span class="tag tag-accent">Python (SciPy, pandas)</span>
               <span class="tag">Statistical Testing</span>
             </div>
           </div>
@@ -254,7 +349,7 @@
             </div>
             <p>Built a 7-year Excel pro forma underwriting model ($11.6M acquisition, 11.2% IRR, 2.12x equity multiple) alongside a PESTEL/SWOT market analysis for a 37,086 SF retail center, synthesized into an executive pitch deck.</p>
             <div class="tags">
-              <span class="tag tag-green">Excel Modeling</span>
+              <span class="tag tag-accent">Excel Modeling</span>
               <span class="tag">Market Strategy</span>
             </div>
           </div>
@@ -297,9 +392,9 @@
           <div class="card skill-group">
             <h4>Analytics & ERP</h4>
             <div class="tags">
-              <span class="tag tag-green">D365 ERP</span>
-              <span class="tag tag-green">Power BI</span>
-              <span class="tag tag-green">DAX</span>
+              <span class="tag tag-accent">D365 ERP</span>
+              <span class="tag tag-accent">Power BI</span>
+              <span class="tag tag-accent">DAX</span>
               <span class="tag">SQL</span>
               <span class="tag">Python (NumPy, pandas, SciPy)</span>
               <span class="tag">MATLAB</span>
@@ -310,7 +405,7 @@
           <div class="card skill-group">
             <h4>Certifications & Programs</h4>
             <div class="tags">
-              <span class="tag tag-green">OSHA 30-Hour</span>
+              <span class="tag tag-accent">OSHA 30-Hour</span>
               <span class="tag">Autodesk Certified User (Fusion & Revit)</span>
               <span class="tag">IBM Data Fundamentals</span>
               <span class="tag">Project Destined CRE Certified</span>
@@ -321,8 +416,8 @@
           <div class="card skill-group">
             <h4>Languages & Focus Areas</h4>
             <div class="tags">
-              <span class="tag tag-green">English (Native)</span>
-              <span class="tag tag-green">Spanish (Fluent)</span>
+              <span class="tag tag-accent">English (Native)</span>
+              <span class="tag tag-accent">Spanish (Fluent)</span>
               <span class="tag">Supply Chain Traceability</span>
               <span class="tag">Decarbonization Analytics</span>
               <span class="tag">AI for Sustainability</span>
